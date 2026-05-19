@@ -1,0 +1,83 @@
+/* Auth page shared styles */
+.page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, var(--stone) 0%, var(--cream) 60%, var(--parchment) 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem 1rem;
+  position: relative;
+}
+
+.backLink {
+  position: fixed;
+  top: 1.5rem;
+  left: 2rem;
+  font-family: var(--font-serif);
+  font-size: 1rem;
+  font-style: italic;
+  color: var(--text-sub);
+  transition: color .2s;
+  z-index: 10;
+}
+.backLink:hover { color: var(--ink); }
+
+.card {
+  background: var(--white);
+  border-radius: var(--radius-xl);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-lg);
+  padding: 3rem;
+  width: 100%;
+  max-width: 460px;
+}
+
+.cardHeader { text-align: center; margin-bottom: 2.5rem; }
+.cardKanji {
+  display: block;
+  font-family: var(--font-serif);
+  font-size: 3rem;
+  color: var(--terra-light);
+  line-height: 1;
+  margin-bottom: .75rem;
+}
+.cardTitle { font-size: 1.8rem; margin-bottom: .4rem; }
+.cardSub { color: var(--text-sub); font-size: .9rem; }
+
+.form { display: flex; flex-direction: column; gap: 1.25rem; }
+
+.demoBox {
+  margin-top: 1.5rem;
+  padding: 1.25rem;
+  background: var(--stone);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border);
+}
+.demoTitle {
+  font-size: .72rem;
+  font-weight: 500;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: .75rem;
+}
+.demoAccounts { display: flex; flex-direction: column; gap: .5rem; }
+.demoBtn {
+  display: flex;
+  align-items: center;
+  gap: .6rem;
+  padding: .6rem .85rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+  background: var(--white);
+  font-size: .83rem;
+  color: var(--text-main);
+  transition: all .2s;
+  text-align: left;
+  cursor: pointer;
+}
+.demoBtn:hover { border-color: var(--moss); background: rgba(122,140,110,.05); }
+
+.switchText { text-align: center; font-size: .88rem; color: var(--text-sub); }
+.switchLink { color: var(--moss-dim); font-weight: 500; transition: color .2s; }
+.switchLink:hover { color: var(--moss); }

@@ -1,0 +1,19 @@
+.modalHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1.75rem;
+}
+.modalTitle { font-size: 1.4rem; }
+.form { display: flex; flex-direction: column; gap: 1.25rem; }
+.row { display: flex; gap: 1rem; }
+.checkLabel {
+  display: flex;
+  align-items: center;
+  gap: .75rem;
+  font-size: .9rem;
+  color: var(--text-main);
+  cursor: pointer;
+}
+.checkLabel input { width: 18px; height: 18px; accent-color: var(--moss); }
+.actions { display: flex; gap: .75rem; justify-content: flex-end; margin-top: .5rem; }
